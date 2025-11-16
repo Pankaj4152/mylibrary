@@ -1,0 +1,32 @@
+# Core ML/NLP
+transformers==4.41.1         # Used: For NLP models and pipelines
+
+# API
+fastapi==0.110.2             # Used: For API creation
+uvicorn==0.29.0              # Used: For serving FastAPI
+
+# Keras (required by transformers, must be <3)
+keras==2.11.0                # Used: For transformers compatibility
+
+torch==2.7.1                 # For deep learning models (commented, not used now)
+# pandas==2.2.2                # For data manipulation (commented, not used now)
+# numpy==1.26.4                # For numerical operations (commented, not used now)
+# opencv-python==4.9.0.80      # For computer vision (commented, not used now)
+# ultralytics==8.1.34          # For YOLO/vision tasks (commented, not used now)
+# sentencepiece==0.1.99        # For Pegasus model (commented, not used now)
+# tokenizers==0.19.1           # For tokenization speedup (commented, not used now)
+# tensorflow==2.11.0           # For TensorFlow models (commented, not used now)
+# tf-keras==2.11.0             # For tf-keras compatibility (commented, not used now)
+
+# Python version (informational, not for pip)
+
+# Requires Python =3.10.18
+
+# Optional: For Pegasus model (sentencepiece is a dependency)
+sentencepiece>=0.1.99
+
+# Optional: For tokenization speedup
+tokenizers>=0.19.1
+keras==2.11.0
+pytest>=7.0.0
+
