@@ -261,4 +261,3 @@ This document was created as a comprehensive answer to the following requests:
 
 ---
 
-**Want a complete, ready-to-deploy FastAPI repo using these patterns? Just ask!**
